@@ -1,4 +1,4 @@
-Underworlds3 (Uwds3)
+# Underworlds3
 
 ## I. Introduction
 
@@ -14,11 +14,11 @@ The timeline is in the same way a set of events or relations that give an extra 
 
 ### The simulator and the beliefs base
 
-One on the particularity of Uwds3 is that the [real-time simulation] is one of the core of the software. It allow the robot to have physical sense of his body at run-time but also to correct physical inconsistency during tabletop scenario by applying gravity and reasoning about collisions which allow the robot to infer the behavior of not visible objects.
+One on the particularity of Uwds3 is that the [real-time simulation](https://pybullet.org/wordpress/) is one of the core of the software. It allow the robot to have physical sense of his body at run-time but also to correct physical inconsistency during tabletop scenario by applying gravity and reasoning about collisions which allow the robot to infer the behavior of not visible objects.
 
 Other particularity is the presence of a tensor based triplet store that store beliefs about agents for long term reasoning, while the timeline store only recent events. The formulation of this beliefs base allow to compute a divergence metric during a collaboration between the robot and a person to trigger repair actions.
 
-More information in the dedicated section.
+More information in the [dedicated section](https://github.com/LAAS-HRI/uwds3/wiki/SimulatorBeliefs).
 
 ### Camera pinhole model
 
@@ -38,6 +38,10 @@ Uwds3 have it's own vector library that additionally implement for each one a st
 - [Vector6D](https://github.com/LAAS-HRI/uwds3/wiki/Vector6D)
 - [Vector6DStable](https://github.com/LAAS-HRI/uwds3/wiki/Vector6DStable)
 
+### SceneNode
+
+- [SceneNode]()
+
 ### Shape
 
 Each node that compose the scene graph can have multiple shapes associated
@@ -49,7 +53,7 @@ Each node that compose the scene graph can have multiple shapes associated
 
 ### Camera
 
-Each node can have one camera associated
+Each node can have one camera associated, note that `face` nodes get automatically a human camera.
 
 - [Camera](https://github.com/LAAS-HRI/uwds3/wiki/Camera)
 - [HumanCamera](https://github.com/LAAS-HRI/uwds3/wiki/HumanCamera)
@@ -66,9 +70,41 @@ The detection represent the output of a detector it is composed by a bounding bo
 
 - [Detection](https://github.com/LAAS-HRI/uwds3/wiki/Detection)
 
-### FacialLandmarks
-### TemporalSituation
-### SceneNode
+### Features
 
+The features are abstract representation used by machine learning and neural networks.
+More information in the [FAQ features section](https://github.com/LAAS-HRI/uwds3/wiki/FAQFeatures)
+
+- [Features](https://github.com/LAAS-HRI/uwds3/wiki/Features)
+
+### FacialLandmarks
+
+The facial landmarks extracted thanks to `dlib` are represented by a feature that have additional methods to extract roi of the face (eyes, mouth etc.)
+
+- [FacialLandmarks](https://github.com/LAAS-HRI/uwds3/wiki/FacialLandmarks)
+
+### TemporalSituation
+
+- [TemporalSituation](https://github.com/LAAS-HRI/uwds3/wiki/TemporalSituation)
 
 ## III. Reasoning
+
+### Assignment
+
+### Detection
+
+### Estimation
+
+### Grounding
+
+### Knowledge
+
+### Monitoring
+
+### Recognition
+
+### Sampling
+
+### Simulation
+
+### Tracking
