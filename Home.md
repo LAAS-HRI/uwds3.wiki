@@ -22,7 +22,7 @@ More information in the [dedicated section](https://github.com/LAAS-HRI/uwds3/wi
 
 ### Camera pinhole model
 
-In underworlds, the pinhole camera model is a key component as it is used to project into a plane the 3D scene. If you are not familiar with this concept [read this opencv lesson](https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html). The scene nodes, represent at the same time the 3D entity in the scene and the 2d bounding box represented by the camera that observe it. For example, one scene node can have multiple and distinct representation depending on how many camera is looking at it.
+The pinhole camera model is a key component as it is used to project into a plane the 3D scene. If you are not familiar with this concept [read this opencv lesson](https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html). The scene nodes, represent at the same time the 3D entity in the scene and the 2d bounding box represented by the camera that observe it. For example, one scene node can have multiple and distinct representation depending on how many camera is looking at it.
 
 ## II. Base types
 
