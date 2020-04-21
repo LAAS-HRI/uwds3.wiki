@@ -105,7 +105,7 @@ The facial landmarks extracted thanks to `dlib` are represented by a feature tha
 
 ### Grounding
 
-### Knowledge
+### Knowledge
 
 ### Monitoring
 
